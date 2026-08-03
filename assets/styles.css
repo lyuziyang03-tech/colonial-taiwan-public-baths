@@ -1,0 +1,584 @@
+/* -----------------------------
+   Global
+----------------------------- */
+
+:root {
+    --paper: #f4f1e8;
+    --white: #ffffff;
+    --ink: #171717;
+    --gray: #777;
+    --line: #1d1d1d;
+
+    --accent-red: #b33a2e;
+    --accent-blue: #254a66;
+    --accent-yellow: #d8a928;
+
+    --shadow: 6px 6px 0px rgba(0,0,0,0.12);
+}
+
+
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+
+    margin:0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0,0,0,0.03) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            rgba(0,0,0,0.03) 1px,
+            transparent 1px
+        ),
+        var(--paper);
+
+    background-size:
+        40px 40px;
+
+    color:var(--ink);
+
+    font-family:
+        "Inter",
+        "Noto Sans TC",
+        "Helvetica Neue",
+        Arial,
+        sans-serif;
+
+}
+
+
+
+/* -----------------------------
+   App container
+----------------------------- */
+
+
+.app-shell {
+
+    max-width:1400px;
+
+    margin:auto;
+
+    padding:40px;
+
+}
+
+
+
+/* -----------------------------
+   Hero
+----------------------------- */
+
+
+.hero {
+
+    border:
+        3px solid var(--line);
+
+    background:white;
+
+    padding:45px 50px;
+
+    margin-bottom:35px;
+
+    position:relative;
+
+    box-shadow:var(--shadow);
+
+}
+
+
+/* decorative block */
+
+.hero::before {
+
+    content:"";
+
+    position:absolute;
+
+    width:80px;
+
+    height:80px;
+
+    background:var(--accent-red);
+
+    right:0;
+
+    top:0;
+
+}
+
+
+.eyebrow {
+
+    font-size:13px;
+
+    letter-spacing:4px;
+
+    text-transform:uppercase;
+
+    font-weight:700;
+
+    color:var(--accent-blue);
+
+}
+
+
+.hero h1 {
+
+    margin:15px 0;
+
+    font-size:48px;
+
+    line-height:1.1;
+
+    font-weight:900;
+
+    letter-spacing:-2px;
+
+}
+
+
+.hero-subtitle {
+
+    max-width:850px;
+
+    font-size:18px;
+
+    line-height:1.7;
+
+    color:#444;
+
+}
+
+
+
+/* -----------------------------
+ Main Grid
+----------------------------- */
+
+
+.main-grid {
+
+    display:grid;
+
+    grid-template-columns:1fr;
+
+    gap:30px;
+
+}
+
+
+
+/* -----------------------------
+ Content Panel
+----------------------------- */
+
+
+.content-panel {
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:30px;
+
+}
+
+
+
+/* -----------------------------
+ Cards
+----------------------------- */
+
+
+.narrative-card {
+
+
+    background:var(--white);
+
+
+    border:
+
+        2px solid var(--line);
+
+
+    padding:32px;
+
+
+    box-shadow:var(--shadow);
+
+
+    position:relative;
+
+
+}
+
+
+/* little geometric marker */
+
+.narrative-card::before {
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    top:0;
+
+    width:10px;
+
+    height:100%;
+
+    background:var(--accent-blue);
+
+}
+
+
+
+.narrative-card h2 {
+
+
+    margin-top:0;
+
+
+    margin-left:15px;
+
+
+    font-size:26px;
+
+
+    letter-spacing:-0.5px;
+
+
+}
+
+
+.narrative-card p,
+
+.narrative-card .dash-markdown {
+
+
+    margin-left:15px;
+
+
+    line-height:1.8;
+
+
+    font-size:16px;
+
+
+}
+
+
+
+/* -----------------------------
+ Metric Cards
+----------------------------- */
+
+
+.metric-row {
+
+
+    display:grid;
+
+
+    grid-template-columns:
+
+        repeat(3,1fr);
+
+
+    gap:20px;
+
+
+}
+
+
+
+.metric-card {
+
+
+    background:white;
+
+
+    border:
+
+        2px solid black;
+
+
+    padding:25px;
+
+
+    min-height:130px;
+
+
+    position:relative;
+
+
+}
+
+
+.metric-card:nth-child(1){
+
+    border-top:8px solid var(--accent-red);
+
+}
+
+
+.metric-card:nth-child(2){
+
+    border-top:8px solid var(--accent-blue);
+
+}
+
+
+.metric-card:nth-child(3){
+
+    border-top:8px solid var(--accent-yellow);
+
+}
+
+
+
+
+.metric-card h3 {
+
+
+    font-size:14px;
+
+
+    text-transform:uppercase;
+
+
+    letter-spacing:2px;
+
+
+}
+
+
+
+.metric-card .value {
+
+
+    font-size:42px;
+
+
+    font-weight:900;
+
+
+}
+
+
+
+/* -----------------------------
+ Tables / Graph containers
+----------------------------- */
+
+
+.table-wrap {
+
+
+    margin-top:25px;
+
+
+    border:
+
+        2px solid black;
+
+
+    background:white;
+
+
+    padding:10px;
+
+
+}
+
+
+
+/* -----------------------------
+ Plotly graph area
+----------------------------- */
+
+
+.js-plotly-plot {
+
+
+    border:none !important;
+
+
+}
+
+
+
+/* remove Plotly white frame */
+
+.plot-container {
+
+
+    background:transparent !important;
+
+
+}
+
+/* ===========================
+   Map control panel
+   =========================== */
+
+.tab-content {
+    width: 100%;
+}
+
+
+.map-controls {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+    padding: 18px 22px;
+    margin-bottom: 18px;
+
+    background: rgba(255,255,255,0.75);
+
+    border: 1px solid rgba(0,0,0,0.08);
+
+    border-radius: 14px;
+
+    box-shadow:
+        0 4px 12px rgba(0,0,0,0.05);
+}
+
+
+
+/* Play button */
+
+.play-button {
+
+    background: #2c3e50;
+
+    color: white;
+
+    border: none;
+
+    padding: 10px 22px;
+
+    border-radius: 20px;
+
+    font-size: 14px;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.15s ease,
+        background 0.2s ease;
+}
+
+
+.play-button:hover {
+
+    background: #1f2d3a;
+
+    transform: translateY(-2px);
+
+}
+
+
+
+/* Slider area */
+
+.year-slider-container {
+
+    flex: 1;
+
+}
+
+
+.slider-title {
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    margin-bottom: 8px;
+
+    color: #555;
+
+}
+
+
+
+/* Plotly map card */
+
+.map-container {
+
+    background:white;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    padding:8px;
+
+    box-shadow:
+        0 8px 24px rgba(0,0,0,0.08);
+
+}
+
+/* Folium map card */
+
+.bath-map {
+
+    border-radius:16px;
+
+}
+
+.folium-event-container {
+
+    display:flex;
+
+    flex-direction:row;
+
+    gap:20px;
+
+    width:100%;
+
+}
+
+
+/* -----------------------------
+ Responsive
+----------------------------- */
+
+
+@media(max-width:900px){
+
+
+    .app-shell{
+
+        padding:20px;
+
+    }
+
+
+    .hero h1{
+
+        font-size:34px;
+
+    }
+
+
+    .metric-row{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+}

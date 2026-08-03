@@ -1,0 +1,3869 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1924,
+        "valid_from": "1924-01-01",
+        "valid_to": "1924-12-31",
+        "place_name": "北投公共浴場",
+        "place_id": "hokutō001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州第一統計書",
+        "published_year": 1926,
+        "category": "公共浴場",
+        "visitor_num": 59800
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.506944,
+          25.136389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1924,
+        "valid_from": "1924-01-01",
+        "valid_to": "1924-12-31",
+        "place_name": "草山公共浴場",
+        "place_id": "sōzan001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州第一統計書",
+        "published_year": 1926,
+        "category": "公共浴場",
+        "visitor_num": 2833
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.550241,
+          25.150999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1924,
+        "valid_from": "1924-01-01",
+        "valid_to": "1924-12-31",
+        "place_name": "ウライ公共浴場",
+        "place_id": "urai001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州第一統計書",
+        "published_year": 1926,
+        "category": "公共浴場",
+        "visitor_num": 5170
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.551193,
+          24.863989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1924,
+        "valid_from": "1924-01-01",
+        "valid_to": "1924-12-31",
+        "place_name": "礁溪公共浴場",
+        "place_id": "shōkei001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州第一統計書",
+        "published_year": 1926,
+        "category": "公共浴場",
+        "visitor_num": 6195
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.7764314,
+          24.830693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1924,
+        "valid_from": "1924-01-01",
+        "valid_to": "1924-12-31",
+        "place_name": "金山公共浴場",
+        "place_id": "kanayama001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州第一統計書",
+        "published_year": 1926,
+        "category": "公共浴場",
+        "visitor_num": 20057
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.646361,
+          25.222147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1924,
+        "valid_from": "1924-01-01",
+        "valid_to": "1924-12-31",
+        "place_name": "礁溪無料浴場",
+        "place_id": "shōkei002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州第一統計書",
+        "published_year": 1926,
+        "category": "公共浴場",
+        "visitor_num": 7320
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.776735,
+          24.830623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1924,
+        "valid_from": "1924-01-01",
+        "valid_to": "1924-12-31",
+        "place_name": "金山婦人浴場",
+        "place_id": "kanayama002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州第一統計書",
+        "published_year": 1926,
+        "category": "公共浴場",
+        "visitor_num": 18250
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.641271,
+          25.2219132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1925,
+        "valid_from": "1925-01-01",
+        "valid_to": "1925-12-31",
+        "place_name": "北投公共浴場",
+        "place_id": "hokutō001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1927,
+        "category": "公共浴場",
+        "visitor_num": 61005
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.506944,
+          25.136389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1925,
+        "valid_from": "1925-01-01",
+        "valid_to": "1925-12-31",
+        "place_name": "草山公共浴場",
+        "place_id": "sōzan001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1927,
+        "category": "公共浴場",
+        "visitor_num": 3317
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.550241,
+          25.150999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1925,
+        "valid_from": "1925-01-01",
+        "valid_to": "1925-12-31",
+        "place_name": "ウライ公共浴場",
+        "place_id": "urai001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1927,
+        "category": "公共浴場",
+        "visitor_num": 12737
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.551193,
+          24.863989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1925,
+        "valid_from": "1925-01-01",
+        "valid_to": "1925-12-31",
+        "place_name": "礁溪公共浴場",
+        "place_id": "shōkei001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1927,
+        "category": "公共浴場",
+        "visitor_num": 7700
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.7764314,
+          24.830693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1925,
+        "valid_from": "1925-01-01",
+        "valid_to": "1925-12-31",
+        "place_name": "金山公共浴場",
+        "place_id": "kanayama001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1927,
+        "category": "公共浴場",
+        "visitor_num": 29808
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.646361,
+          25.222147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1925,
+        "valid_from": "1925-01-01",
+        "valid_to": "1925-12-31",
+        "place_name": "礁溪無料浴場",
+        "place_id": "shōkei002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1927,
+        "category": "公共浴場",
+        "visitor_num": 4500
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.776735,
+          24.830623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1925,
+        "valid_from": "1925-01-01",
+        "valid_to": "1925-12-31",
+        "place_name": "金山婦人浴場",
+        "place_id": "kanayama002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1927,
+        "category": "公共浴場",
+        "visitor_num": 36200
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.641271,
+          25.2219132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1926,
+        "valid_from": "1926-01-01",
+        "valid_to": "1926-12-31",
+        "place_name": "北投公共浴場",
+        "place_id": "hokutō001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1928,
+        "category": "公共浴場",
+        "visitor_num": 61340
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.506944,
+          25.136389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1926,
+        "valid_from": "1926-01-01",
+        "valid_to": "1926-12-31",
+        "place_name": "草山公共浴場",
+        "place_id": "sōzan001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1928,
+        "category": "公共浴場",
+        "visitor_num": 4941
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.550241,
+          25.150999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1926,
+        "valid_from": "1926-01-01",
+        "valid_to": "1926-12-31",
+        "place_name": "ウライ公共浴場",
+        "place_id": "urai001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1928,
+        "category": "公共浴場",
+        "visitor_num": 37804
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.551193,
+          24.863989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1926,
+        "valid_from": "1926-01-01",
+        "valid_to": "1926-12-31",
+        "place_name": "礁溪公共浴場",
+        "place_id": "shōkei001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1928,
+        "category": "公共浴場",
+        "visitor_num": 8775
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.7764314,
+          24.830693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1926,
+        "valid_from": "1926-01-01",
+        "valid_to": "1926-12-31",
+        "place_name": "金山公共浴場",
+        "place_id": "kanayama001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1928,
+        "category": "公共浴場",
+        "visitor_num": 17434
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.646361,
+          25.222147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1926,
+        "valid_from": "1926-01-01",
+        "valid_to": "1926-12-31",
+        "place_name": "礁溪無料浴場",
+        "place_id": "shōkei002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1928,
+        "category": "公共浴場",
+        "visitor_num": 4680
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.776735,
+          24.830623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1926,
+        "valid_from": "1926-01-01",
+        "valid_to": "1926-12-31",
+        "place_name": "金山婦人浴場",
+        "place_id": "kanayama002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1928,
+        "category": "公共浴場",
+        "visitor_num": 17325
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.641271,
+          25.2219132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1927,
+        "valid_from": "1927-01-01",
+        "valid_to": "1927-12-31",
+        "place_name": "北投公共浴場",
+        "place_id": "hokutō001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1929,
+        "category": "公共浴場",
+        "visitor_num": 57251
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.506944,
+          25.136389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1927,
+        "valid_from": "1927-01-01",
+        "valid_to": "1927-12-31",
+        "place_name": "草山公共浴場",
+        "place_id": "sōzan001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1929,
+        "category": "公共浴場",
+        "visitor_num": 5912
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.550241,
+          25.150999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1927,
+        "valid_from": "1927-01-01",
+        "valid_to": "1927-12-31",
+        "place_name": "ウライ公共浴場",
+        "place_id": "urai001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1929,
+        "category": "公共浴場",
+        "visitor_num": 15535
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.551193,
+          24.863989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1927,
+        "valid_from": "1927-01-01",
+        "valid_to": "1927-12-31",
+        "place_name": "礁溪公共浴場",
+        "place_id": "shōkei001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1929,
+        "category": "公共浴場",
+        "visitor_num": 13494
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.7764314,
+          24.830693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1927,
+        "valid_from": "1927-01-01",
+        "valid_to": "1927-12-31",
+        "place_name": "金山公共浴場",
+        "place_id": "kanayama001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1929,
+        "category": "公共浴場",
+        "visitor_num": 38946
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.646361,
+          25.222147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1927,
+        "valid_from": "1927-01-01",
+        "valid_to": "1927-12-31",
+        "place_name": "礁溪無料浴場",
+        "place_id": "shōkei002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1929,
+        "category": "公共浴場",
+        "visitor_num": 5720
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.776735,
+          24.830623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1927,
+        "valid_from": "1927-01-01",
+        "valid_to": "1927-12-31",
+        "place_name": "金山婦人浴場",
+        "place_id": "kanayama002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1929,
+        "category": "公共浴場",
+        "visitor_num": 28494
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.641271,
+          25.2219132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1928,
+        "valid_from": "1928-01-01",
+        "valid_to": "1928-12-31",
+        "place_name": "北投公共浴場",
+        "place_id": "hokutō001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1930,
+        "category": "公共浴場",
+        "visitor_num": 53807
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.506944,
+          25.136389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1928,
+        "valid_from": "1928-01-01",
+        "valid_to": "1928-12-31",
+        "place_name": "草山公共浴場",
+        "place_id": "sōzan001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1930,
+        "category": "公共浴場",
+        "visitor_num": 6307
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.550241,
+          25.150999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1928,
+        "valid_from": "1928-01-01",
+        "valid_to": "1928-12-31",
+        "place_name": "ウライ公共浴場",
+        "place_id": "urai001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1930,
+        "category": "公共浴場",
+        "visitor_num": 15852
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.551193,
+          24.863989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1928,
+        "valid_from": "1928-01-01",
+        "valid_to": "1928-12-31",
+        "place_name": "礁溪公共浴場",
+        "place_id": "shōkei001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1930,
+        "category": "公共浴場",
+        "visitor_num": 12686
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.7764314,
+          24.830693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1928,
+        "valid_from": "1928-01-01",
+        "valid_to": "1928-12-31",
+        "place_name": "金山公共浴場",
+        "place_id": "kanayama001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1930,
+        "category": "公共浴場",
+        "visitor_num": 37354
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.646361,
+          25.222147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1928,
+        "valid_from": "1928-01-01",
+        "valid_to": "1928-12-31",
+        "place_name": "礁溪無料浴場",
+        "place_id": "shōkei002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1930,
+        "category": "公共浴場",
+        "visitor_num": 7300
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.776735,
+          24.830623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1928,
+        "valid_from": "1928-01-01",
+        "valid_to": "1928-12-31",
+        "place_name": "金山婦人浴場",
+        "place_id": "kanayama002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1930,
+        "category": "公共浴場",
+        "visitor_num": 19686
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.641271,
+          25.2219132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1928,
+        "valid_from": "1928-01-01",
+        "valid_to": "1928-12-31",
+        "place_name": "金山同志公共浴場",
+        "place_id": "kanayama003",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1930,
+        "category": "公共浴場",
+        "visitor_num": 41208
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.640446,
+          25.221812
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1929,
+        "valid_from": "1929-01-01",
+        "valid_to": "1929-12-31",
+        "place_name": "北投公共浴場",
+        "place_id": "hokutō001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1931,
+        "category": "公共浴場",
+        "visitor_num": 9683
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.506944,
+          25.136389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1929,
+        "valid_from": "1929-01-01",
+        "valid_to": "1929-12-31",
+        "place_name": "草山公共浴場",
+        "place_id": "sōzan001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1931,
+        "category": "公共浴場",
+        "visitor_num": 8284
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.550241,
+          25.150999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1929,
+        "valid_from": "1929-01-01",
+        "valid_to": "1929-12-31",
+        "place_name": "ウライ公共浴場",
+        "place_id": "urai001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1931,
+        "category": "公共浴場",
+        "visitor_num": 33105
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.551193,
+          24.863989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1929,
+        "valid_from": "1929-01-01",
+        "valid_to": "1929-12-31",
+        "place_name": "礁溪公共浴場",
+        "place_id": "shōkei001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1931,
+        "category": "公共浴場",
+        "visitor_num": 14886
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.7764314,
+          24.830693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1929,
+        "valid_from": "1929-01-01",
+        "valid_to": "1929-12-31",
+        "place_name": "金山公共浴場",
+        "place_id": "kanayama001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1931,
+        "category": "公共浴場",
+        "visitor_num": 59826
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.646361,
+          25.222147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1929,
+        "valid_from": "1929-01-01",
+        "valid_to": "1929-12-31",
+        "place_name": "礁溪無料浴場",
+        "place_id": "shōkei002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1931,
+        "category": "公共浴場",
+        "visitor_num": 9100
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.776735,
+          24.830623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1929,
+        "valid_from": "1929-01-01",
+        "valid_to": "1929-12-31",
+        "place_name": "金山婦人浴場",
+        "place_id": "kanayama002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1931,
+        "category": "公共浴場",
+        "visitor_num": 19366
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.641271,
+          25.2219132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1929,
+        "valid_from": "1929-01-01",
+        "valid_to": "1929-12-31",
+        "place_name": "金山同志公共浴場",
+        "place_id": "kanayama003",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1931,
+        "category": "公共浴場",
+        "visitor_num": 42878
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.640446,
+          25.221812
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1930,
+        "valid_from": "1930-01-01",
+        "valid_to": "1930-12-31",
+        "place_name": "北投公共浴場",
+        "place_id": "hokutō001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1932,
+        "category": "公共浴場",
+        "visitor_num": 61783
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.506944,
+          25.136389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1930,
+        "valid_from": "1930-01-01",
+        "valid_to": "1930-12-31",
+        "place_name": "草山公共浴場",
+        "place_id": "sōzan001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1932,
+        "category": "公共浴場",
+        "visitor_num": 8199
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.550241,
+          25.150999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1930,
+        "valid_from": "1930-01-01",
+        "valid_to": "1930-12-31",
+        "place_name": "草山衆樂園",
+        "place_id": "sōzan002",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1932,
+        "category": "公共浴場",
+        "visitor_num": 5801
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.549783,
+          25.150813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1930,
+        "valid_from": "1930-01-01",
+        "valid_to": "1930-12-31",
+        "place_name": "ウライ公共浴場",
+        "place_id": "urai001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1932,
+        "category": "公共浴場",
+        "visitor_num": 15189
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.551193,
+          24.863989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1930,
+        "valid_from": "1930-01-01",
+        "valid_to": "1930-12-31",
+        "place_name": "礁溪公共浴場",
+        "place_id": "shōkei001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1932,
+        "category": "公共浴場",
+        "visitor_num": 41116
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.7764314,
+          24.830693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1930,
+        "valid_from": "1930-01-01",
+        "valid_to": "1930-12-31",
+        "place_name": "金山公共浴場",
+        "place_id": "kanayama001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1932,
+        "category": "公共浴場",
+        "visitor_num": 95044
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.646361,
+          25.222147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1930,
+        "valid_from": "1930-01-01",
+        "valid_to": "1930-12-31",
+        "place_name": "金山同志公共浴場",
+        "place_id": "kanayama003",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1932,
+        "category": "公共浴場",
+        "visitor_num": 50038
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.640446,
+          25.221812
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1930,
+        "valid_from": "1930-01-01",
+        "valid_to": "1930-12-31",
+        "place_name": "金山婦人浴場",
+        "place_id": "kanayama002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1932,
+        "category": "公共浴場",
+        "visitor_num": 22844
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.641271,
+          25.2219132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1930,
+        "valid_from": "1930-01-01",
+        "valid_to": "1930-12-31",
+        "place_name": "礁溪無料浴場",
+        "place_id": "shōkei002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1932,
+        "category": "公共浴場",
+        "visitor_num": 9350
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.776735,
+          24.830623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1931,
+        "valid_from": "1931-01-01",
+        "valid_to": "1931-12-31",
+        "place_name": "北投公共浴場",
+        "place_id": "hokutō001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1933,
+        "category": "公共浴場",
+        "visitor_num": 46432
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.506944,
+          25.136389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1931,
+        "valid_from": "1931-01-01",
+        "valid_to": "1931-12-31",
+        "place_name": "草山公共浴場",
+        "place_id": "sōzan001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1933,
+        "category": "公共浴場",
+        "visitor_num": 6171
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.550241,
+          25.150999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1931,
+        "valid_from": "1931-01-01",
+        "valid_to": "1931-12-31",
+        "place_name": "草山衆樂園",
+        "place_id": "sōzan002",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1933,
+        "category": "公共浴場",
+        "visitor_num": 52483
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.549783,
+          25.150813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1931,
+        "valid_from": "1931-01-01",
+        "valid_to": "1931-12-31",
+        "place_name": "ウライ公共浴場",
+        "place_id": "urai001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1933,
+        "category": "公共浴場",
+        "visitor_num": 10589
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.551193,
+          24.863989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1931,
+        "valid_from": "1931-01-01",
+        "valid_to": "1931-12-31",
+        "place_name": "礁溪公共浴場",
+        "place_id": "shōkei001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1933,
+        "category": "公共浴場",
+        "visitor_num": 38656
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.7764314,
+          24.830693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1931,
+        "valid_from": "1931-01-01",
+        "valid_to": "1931-12-31",
+        "place_name": "金山公共浴場",
+        "place_id": "kanayama001",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1933,
+        "category": "公共浴場",
+        "visitor_num": 12912
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.646361,
+          25.222147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1931,
+        "valid_from": "1931-01-01",
+        "valid_to": "1931-12-31",
+        "place_name": "金山同志公共浴場",
+        "place_id": "kanayama003",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1933,
+        "category": "公共浴場",
+        "visitor_num": 75076
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.640446,
+          25.221812
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1931,
+        "valid_from": "1931-01-01",
+        "valid_to": "1931-12-31",
+        "place_name": "金山婦人浴場",
+        "place_id": "kanayama002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1933,
+        "category": "公共浴場",
+        "visitor_num": 50560
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.641271,
+          25.2219132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1931,
+        "valid_from": "1931-01-01",
+        "valid_to": "1931-12-31",
+        "place_name": "礁溪無料浴場",
+        "place_id": "shōkei002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1933,
+        "category": "公共浴場",
+        "visitor_num": 14600
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.776735,
+          24.830623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1932,
+        "valid_from": "1932-01-01",
+        "valid_to": "1932-12-31",
+        "place_name": "北投公共浴場",
+        "place_id": "hokutō001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1934,
+        "category": "公共浴場",
+        "visitor_num": 61223
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.506944,
+          25.136389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1932,
+        "valid_from": "1932-01-01",
+        "valid_to": "1932-12-31",
+        "place_name": "草山公共浴場",
+        "place_id": "sōzan001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1934,
+        "category": "公共浴場",
+        "visitor_num": 2184
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.550241,
+          25.150999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1932,
+        "valid_from": "1932-01-01",
+        "valid_to": "1932-12-31",
+        "place_name": "草山衆樂園",
+        "place_id": "sōzan002",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1934,
+        "category": "公共浴場",
+        "visitor_num": 54816
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.549783,
+          25.150813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1932,
+        "valid_from": "1932-01-01",
+        "valid_to": "1932-12-31",
+        "place_name": "礁溪公共浴場",
+        "place_id": "shōkei001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1934,
+        "category": "公共浴場",
+        "visitor_num": 12541
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.7764314,
+          24.830693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1932,
+        "valid_from": "1932-01-01",
+        "valid_to": "1932-12-31",
+        "place_name": "ウライ公共浴場",
+        "place_id": "urai001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1934,
+        "category": "公共浴場",
+        "visitor_num": 44305
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.551193,
+          24.863989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1932,
+        "valid_from": "1932-01-01",
+        "valid_to": "1932-12-31",
+        "place_name": "金山公共浴場",
+        "place_id": "kanayama001",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1934,
+        "category": "公共浴場",
+        "visitor_num": 13923
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.646361,
+          25.222147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1932,
+        "valid_from": "1932-01-01",
+        "valid_to": "1932-12-31",
+        "place_name": "金山同志公共浴場",
+        "place_id": "kanayama003",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1934,
+        "category": "公共浴場",
+        "visitor_num": 80882
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.640446,
+          25.221812
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1932,
+        "valid_from": "1932-01-01",
+        "valid_to": "1932-12-31",
+        "place_name": "金山婦人浴場",
+        "place_id": "kanayama002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1934,
+        "category": "公共浴場",
+        "visitor_num": 71612
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.641271,
+          25.2219132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1932,
+        "valid_from": "1932-01-01",
+        "valid_to": "1932-12-31",
+        "place_name": "礁溪公衆浴場",
+        "place_id": "shōkei002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1934,
+        "category": "公共浴場",
+        "visitor_num": 14600
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.776735,
+          24.830623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1932,
+        "valid_from": "1932-01-01",
+        "valid_to": "1932-12-31",
+        "place_name": "蘇澳公共浴場",
+        "place_id": "suō001",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1934,
+        "category": "公共浴場",
+        "visitor_num": 1080
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.850654,
+          24.597479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1933,
+        "valid_from": "1933-01-01",
+        "valid_to": "1933-12-31",
+        "place_name": "北投公共浴場",
+        "place_id": "hokutō001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1935,
+        "category": "公共浴場",
+        "visitor_num": 50188
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.506944,
+          25.136389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1933,
+        "valid_from": "1933-01-01",
+        "valid_to": "1933-12-31",
+        "place_name": "草山衆樂園",
+        "place_id": "sōzan002",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1935,
+        "category": "公共浴場",
+        "visitor_num": 62803
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.549783,
+          25.150813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1933,
+        "valid_from": "1933-01-01",
+        "valid_to": "1933-12-31",
+        "place_name": "礁溪公共浴場",
+        "place_id": "shōkei001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1935,
+        "category": "公共浴場",
+        "visitor_num": 13725
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.7764314,
+          24.830693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1933,
+        "valid_from": "1933-01-01",
+        "valid_to": "1933-12-31",
+        "place_name": "ウライ公共浴場",
+        "place_id": "urai001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1935,
+        "category": "公共浴場",
+        "visitor_num": 46777
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.551193,
+          24.863989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1933,
+        "valid_from": "1933-01-01",
+        "valid_to": "1933-12-31",
+        "place_name": "金山公共浴場",
+        "place_id": "kanayama001",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1935,
+        "category": "公共浴場",
+        "visitor_num": 6983
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.646361,
+          25.222147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1933,
+        "valid_from": "1933-01-01",
+        "valid_to": "1933-12-31",
+        "place_name": "金山同志公共浴場",
+        "place_id": "kanayama003",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1935,
+        "category": "公共浴場",
+        "visitor_num": 59298
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.640446,
+          25.221812
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1933,
+        "valid_from": "1933-01-01",
+        "valid_to": "1933-12-31",
+        "place_name": "金山婦人浴場",
+        "place_id": "kanayama002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1935,
+        "category": "公共浴場",
+        "visitor_num": 50118
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.641271,
+          25.2219132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1933,
+        "valid_from": "1933-01-01",
+        "valid_to": "1933-12-31",
+        "place_name": "礁溪公衆浴場",
+        "place_id": "shōkei002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1935,
+        "category": "公共浴場",
+        "visitor_num": 15000
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.776735,
+          24.830623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1933,
+        "valid_from": "1933-01-01",
+        "valid_to": "1933-12-31",
+        "place_name": "蘇澳公共浴場",
+        "place_id": "suō001",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1935,
+        "category": "公共浴場",
+        "visitor_num": 4231
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.850654,
+          24.597479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1934,
+        "valid_from": "1934-01-01",
+        "valid_to": "1934-12-31",
+        "place_name": "北投公共浴場",
+        "place_id": "hokutō001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1936,
+        "category": "公共浴場",
+        "visitor_num": 46031
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.506944,
+          25.136389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1934,
+        "valid_from": "1934-01-01",
+        "valid_to": "1934-12-31",
+        "place_name": "草山衆樂園",
+        "place_id": "sōzan002",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1936,
+        "category": "公共浴場",
+        "visitor_num": 56958
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.549783,
+          25.150813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1934,
+        "valid_from": "1934-01-01",
+        "valid_to": "1934-12-31",
+        "place_name": "礁溪公共浴場",
+        "place_id": "shōkei001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1936,
+        "category": "公共浴場",
+        "visitor_num": 13337
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.7764314,
+          24.830693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1934,
+        "valid_from": "1934-01-01",
+        "valid_to": "1934-12-31",
+        "place_name": "ウライ公共浴場",
+        "place_id": "urai001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1936,
+        "category": "公共浴場",
+        "visitor_num": 38346
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.551193,
+          24.863989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1934,
+        "valid_from": "1934-01-01",
+        "valid_to": "1934-12-31",
+        "place_name": "北投庄營浴場",
+        "place_id": "hokutō002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1936,
+        "category": "公共浴場",
+        "visitor_num": 48143
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.50094,
+          25.134022
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1934,
+        "valid_from": "1934-01-01",
+        "valid_to": "1934-12-31",
+        "place_name": "金山公共浴場",
+        "place_id": "kanayama001",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1936,
+        "category": "公共浴場",
+        "visitor_num": 6983
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.646361,
+          25.222147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1934,
+        "valid_from": "1934-01-01",
+        "valid_to": "1934-12-31",
+        "place_name": "金山同志公共浴場",
+        "place_id": "kanayama003",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1936,
+        "category": "公共浴場",
+        "visitor_num": 62357
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.640446,
+          25.221812
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1934,
+        "valid_from": "1934-01-01",
+        "valid_to": "1934-12-31",
+        "place_name": "金山婦人浴場",
+        "place_id": "kanayama002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1936,
+        "category": "公共浴場",
+        "visitor_num": 42175
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.641271,
+          25.2219132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1934,
+        "valid_from": "1934-01-01",
+        "valid_to": "1934-12-31",
+        "place_name": "礁溪公衆浴場",
+        "place_id": "shōkei002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1936,
+        "category": "公共浴場",
+        "visitor_num": 15800
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.776735,
+          24.830623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1934,
+        "valid_from": "1934-01-01",
+        "valid_to": "1934-12-31",
+        "place_name": "蘇澳公共浴場",
+        "place_id": "suō001",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1936,
+        "category": "公共浴場",
+        "visitor_num": 4231
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.850654,
+          24.597479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1934,
+        "valid_from": "1934-01-01",
+        "valid_to": "1934-12-31",
+        "place_name": "磺港砂溫泉場",
+        "place_id": "kanayama004",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1936,
+        "category": "公共浴場",
+        "visitor_num": 54750
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.64399,
+          25.228124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1935,
+        "valid_from": "1935-01-01",
+        "valid_to": "1935-12-31",
+        "place_name": "草山衆樂園",
+        "place_id": "sōzan002",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1937,
+        "category": "公共浴場",
+        "visitor_num": 55131
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.549783,
+          25.150813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1935,
+        "valid_from": "1935-01-01",
+        "valid_to": "1935-12-31",
+        "place_name": "北投公共浴場",
+        "place_id": "hokutō001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1937,
+        "category": "公共浴場",
+        "visitor_num": 113327
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.506944,
+          25.136389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1935,
+        "valid_from": "1935-01-01",
+        "valid_to": "1935-12-31",
+        "place_name": "礁溪公共浴場",
+        "place_id": "shōkei001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1937,
+        "category": "公共浴場",
+        "visitor_num": 13203
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.7764314,
+          24.830693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1935,
+        "valid_from": "1935-01-01",
+        "valid_to": "1935-12-31",
+        "place_name": "ウライ公共浴場",
+        "place_id": "urai001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1937,
+        "category": "公共浴場",
+        "visitor_num": 26957
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.551193,
+          24.863989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1935,
+        "valid_from": "1935-01-01",
+        "valid_to": "1935-12-31",
+        "place_name": "金山公共浴場",
+        "place_id": "kanayama001",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1937,
+        "category": "公共浴場",
+        "visitor_num": 12118
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.646361,
+          25.222147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1935,
+        "valid_from": "1935-01-01",
+        "valid_to": "1935-12-31",
+        "place_name": "金山同志公共浴場",
+        "place_id": "kanayama003",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1937,
+        "category": "公共浴場",
+        "visitor_num": 100165
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.640446,
+          25.221812
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1935,
+        "valid_from": "1935-01-01",
+        "valid_to": "1935-12-31",
+        "place_name": "金山婦人浴場",
+        "place_id": "kanayama002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1937,
+        "category": "公共浴場",
+        "visitor_num": 75067
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.641271,
+          25.2219132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1935,
+        "valid_from": "1935-01-01",
+        "valid_to": "1935-12-31",
+        "place_name": "北投庄營浴場",
+        "place_id": "hokutō002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1937,
+        "category": "公共浴場",
+        "visitor_num": 109439
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.50094,
+          25.134022
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1935,
+        "valid_from": "1935-01-01",
+        "valid_to": "1935-12-31",
+        "place_name": "礁溪公衆浴場",
+        "place_id": "shōkei002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1937,
+        "category": "公共浴場",
+        "visitor_num": 16500
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.776735,
+          24.830623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1935,
+        "valid_from": "1935-01-01",
+        "valid_to": "1935-12-31",
+        "place_name": "蘇澳公共浴場",
+        "place_id": "suō001",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1937,
+        "category": "公共浴場",
+        "visitor_num": 5891
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.850654,
+          24.597479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1935,
+        "valid_from": "1935-01-01",
+        "valid_to": "1935-12-31",
+        "place_name": "磺港砂溫泉場",
+        "place_id": "kanayama004",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1937,
+        "category": "公共浴場",
+        "visitor_num": 60000
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.64399,
+          25.228124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1936,
+        "valid_from": "1936-01-01",
+        "valid_to": "1936-12-31",
+        "place_name": "草山衆樂園",
+        "place_id": "sōzan002",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1938,
+        "category": "公共浴場",
+        "visitor_num": 57086
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.549783,
+          25.150813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1936,
+        "valid_from": "1936-01-01",
+        "valid_to": "1936-12-31",
+        "place_name": "北投公共浴場",
+        "place_id": "hokutō001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1938,
+        "category": "公共浴場",
+        "visitor_num": 37613
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.506944,
+          25.136389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1936,
+        "valid_from": "1936-01-01",
+        "valid_to": "1936-12-31",
+        "place_name": "礁溪公共浴場",
+        "place_id": "shōkei001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1938,
+        "category": "公共浴場",
+        "visitor_num": 18542
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.7764314,
+          24.830693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1936,
+        "valid_from": "1936-01-01",
+        "valid_to": "1936-12-31",
+        "place_name": "ウライ公共浴場",
+        "place_id": "urai001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1938,
+        "category": "公共浴場",
+        "visitor_num": 25031
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.551193,
+          24.863989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1936,
+        "valid_from": "1936-01-01",
+        "valid_to": "1936-12-31",
+        "place_name": "金山公共浴場",
+        "place_id": "kanayama001",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1938,
+        "category": "公共浴場",
+        "visitor_num": 4038
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.646361,
+          25.222147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1936,
+        "valid_from": "1936-01-01",
+        "valid_to": "1936-12-31",
+        "place_name": "金山同志公共浴場",
+        "place_id": "kanayama003",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1938,
+        "category": "公共浴場",
+        "visitor_num": 88220
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.640446,
+          25.221812
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1936,
+        "valid_from": "1936-01-01",
+        "valid_to": "1936-12-31",
+        "place_name": "金山婦人浴場",
+        "place_id": "kanayama002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1938,
+        "category": "公共浴場",
+        "visitor_num": 51190
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.641271,
+          25.2219132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1936,
+        "valid_from": "1936-01-01",
+        "valid_to": "1936-12-31",
+        "place_name": "北投庄營浴場",
+        "place_id": "hokutō002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1938,
+        "category": "公共浴場",
+        "visitor_num": 115499
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.50094,
+          25.134022
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1936,
+        "valid_from": "1936-01-01",
+        "valid_to": "1936-12-31",
+        "place_name": "礁溪公衆浴場",
+        "place_id": "shōkei002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1938,
+        "category": "公共浴場",
+        "visitor_num": 1900
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.776735,
+          24.830623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1936,
+        "valid_from": "1936-01-01",
+        "valid_to": "1936-12-31",
+        "place_name": "蘇澳公共浴場",
+        "place_id": "suō001",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1938,
+        "category": "公共浴場",
+        "visitor_num": 15280
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.850654,
+          24.597479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1936,
+        "valid_from": "1936-01-01",
+        "valid_to": "1936-12-31",
+        "place_name": "磺港砂溫泉場",
+        "place_id": "kanayama004",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1938,
+        "category": "公共浴場",
+        "visitor_num": 5000
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.64399,
+          25.228124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1937,
+        "valid_from": "1937-01-01",
+        "valid_to": "1937-12-31",
+        "place_name": "草山衆樂園",
+        "place_id": "sōzan002",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1939,
+        "category": "公共浴場",
+        "visitor_num": 56035
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.549783,
+          25.150813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1937,
+        "valid_from": "1937-01-01",
+        "valid_to": "1937-12-31",
+        "place_name": "北投公共浴場",
+        "place_id": "hokutō001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1939,
+        "category": "公共浴場",
+        "visitor_num": 51436
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.506944,
+          25.136389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1937,
+        "valid_from": "1937-01-01",
+        "valid_to": "1937-12-31",
+        "place_name": "礁溪公共浴場",
+        "place_id": "shōkei001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1939,
+        "category": "公共浴場",
+        "visitor_num": 13401
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.7764314,
+          24.830693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1937,
+        "valid_from": "1937-01-01",
+        "valid_to": "1937-12-31",
+        "place_name": "ウライ公共浴場",
+        "place_id": "urai001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1939,
+        "category": "公共浴場",
+        "visitor_num": 6745
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.551193,
+          24.863989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1937,
+        "valid_from": "1937-01-01",
+        "valid_to": "1937-12-31",
+        "place_name": "金山公共浴場",
+        "place_id": "kanayama001",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1939,
+        "category": "公共浴場",
+        "visitor_num": 1749
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.646361,
+          25.222147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1937,
+        "valid_from": "1937-01-01",
+        "valid_to": "1937-12-31",
+        "place_name": "金山同志公共浴場",
+        "place_id": "kanayama003",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1939,
+        "category": "公共浴場",
+        "visitor_num": 84378
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.640446,
+          25.221812
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1937,
+        "valid_from": "1937-01-01",
+        "valid_to": "1937-12-31",
+        "place_name": "金山婦人浴場",
+        "place_id": "kanayama002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1939,
+        "category": "公共浴場",
+        "visitor_num": 57918
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.641271,
+          25.2219132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1937,
+        "valid_from": "1937-01-01",
+        "valid_to": "1937-12-31",
+        "place_name": "北投庄營浴場",
+        "place_id": "hokutō002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1939,
+        "category": "公共浴場",
+        "visitor_num": 96920
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.50094,
+          25.134022
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1937,
+        "valid_from": "1937-01-01",
+        "valid_to": "1937-12-31",
+        "place_name": "礁溪公衆浴場",
+        "place_id": "shōkei002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1939,
+        "category": "公共浴場",
+        "visitor_num": 18600
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.776735,
+          24.830623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1937,
+        "valid_from": "1937-01-01",
+        "valid_to": "1937-12-31",
+        "place_name": "蘇澳公共浴場",
+        "place_id": "suō001",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1939,
+        "category": "公共浴場",
+        "visitor_num": 5792
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.850654,
+          24.597479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1937,
+        "valid_from": "1937-01-01",
+        "valid_to": "1937-12-31",
+        "place_name": "磺港砂溫泉場",
+        "place_id": "kanayama004",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1939,
+        "category": "公共浴場",
+        "visitor_num": 6800
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.64399,
+          25.228124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1938,
+        "valid_from": "1938-01-01",
+        "valid_to": "1938-12-31",
+        "place_name": "草山衆樂園",
+        "place_id": "sōzan002",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1940,
+        "category": "公共浴場",
+        "visitor_num": 60112
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.549783,
+          25.150813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1938,
+        "valid_from": "1938-01-01",
+        "valid_to": "1938-12-31",
+        "place_name": "北投公共浴場",
+        "place_id": "hokutō001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1940,
+        "category": "公共浴場",
+        "visitor_num": 63941
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.506944,
+          25.136389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1938,
+        "valid_from": "1938-01-01",
+        "valid_to": "1938-12-31",
+        "place_name": "礁溪公共浴場",
+        "place_id": "shōkei001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1940,
+        "category": "公共浴場",
+        "visitor_num": 19864
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.7764314,
+          24.830693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1938,
+        "valid_from": "1938-01-01",
+        "valid_to": "1938-12-31",
+        "place_name": "ウライ公共浴場",
+        "place_id": "urai001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1940,
+        "category": "公共浴場",
+        "visitor_num": 2534
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.551193,
+          24.863989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1938,
+        "valid_from": "1938-01-01",
+        "valid_to": "1938-12-31",
+        "place_name": "金山公共浴場",
+        "place_id": "kanayama001",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1940,
+        "category": "公共浴場",
+        "visitor_num": 3009
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.646361,
+          25.222147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1938,
+        "valid_from": "1938-01-01",
+        "valid_to": "1938-12-31",
+        "place_name": "金山同志公共浴場",
+        "place_id": "kanayama003",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1940,
+        "category": "公共浴場",
+        "visitor_num": 179429
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.640446,
+          25.221812
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1938,
+        "valid_from": "1938-01-01",
+        "valid_to": "1938-12-31",
+        "place_name": "金山婦人浴場",
+        "place_id": "kanayama002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1940,
+        "category": "公共浴場",
+        "visitor_num": 84989
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.641271,
+          25.2219132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1938,
+        "valid_from": "1938-01-01",
+        "valid_to": "1938-12-31",
+        "place_name": "北投庄營浴場",
+        "place_id": "hokutō002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1940,
+        "category": "公共浴場",
+        "visitor_num": 101543
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.50094,
+          25.134022
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1938,
+        "valid_from": "1938-01-01",
+        "valid_to": "1938-12-31",
+        "place_name": "礁溪公衆浴場",
+        "place_id": "shōkei002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1940,
+        "category": "公共浴場",
+        "visitor_num": 20600
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.776735,
+          24.830623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1938,
+        "valid_from": "1938-01-01",
+        "valid_to": "1938-12-31",
+        "place_name": "蘇澳公共浴場",
+        "place_id": "suō001",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1940,
+        "category": "公共浴場",
+        "visitor_num": 3456
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.850654,
+          24.597479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1938,
+        "valid_from": "1938-01-01",
+        "valid_to": "1938-12-31",
+        "place_name": "磺港砂溫泉場",
+        "place_id": "kanayama004",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1940,
+        "category": "公共浴場",
+        "visitor_num": 80000
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.64399,
+          25.228124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1939,
+        "valid_from": "1939-01-01",
+        "valid_to": "1939-12-31",
+        "place_name": "草山衆樂園",
+        "place_id": "sōzan002",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1941,
+        "category": "公共浴場",
+        "visitor_num": 63510
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.549783,
+          25.150813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1939,
+        "valid_from": "1939-01-01",
+        "valid_to": "1939-12-31",
+        "place_name": "北投公共浴場",
+        "place_id": "hokutō001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1941,
+        "category": "公共浴場",
+        "visitor_num": 73573
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.506944,
+          25.136389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1939,
+        "valid_from": "1939-01-01",
+        "valid_to": "1939-12-31",
+        "place_name": "礁溪公共浴場",
+        "place_id": "shōkei001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1941,
+        "category": "公共浴場",
+        "visitor_num": 26744
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.7764314,
+          24.830693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1939,
+        "valid_from": "1939-01-01",
+        "valid_to": "1939-12-31",
+        "place_name": "ウライ公共浴場",
+        "place_id": "urai001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1941,
+        "category": "公共浴場",
+        "visitor_num": 3048
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.551193,
+          24.863989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1939,
+        "valid_from": "1939-01-01",
+        "valid_to": "1939-12-31",
+        "place_name": "金山公共浴場",
+        "place_id": "kanayama001",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1941,
+        "category": "公共浴場",
+        "visitor_num": 4339
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.646361,
+          25.222147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1939,
+        "valid_from": "1939-01-01",
+        "valid_to": "1939-12-31",
+        "place_name": "金山同志公共浴場",
+        "place_id": "kanayama003",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1941,
+        "category": "公共浴場",
+        "visitor_num": 95004
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.640446,
+          25.221812
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1939,
+        "valid_from": "1939-01-01",
+        "valid_to": "1939-12-31",
+        "place_name": "金山婦人浴場",
+        "place_id": "kanayama002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1941,
+        "category": "公共浴場",
+        "visitor_num": 61198
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.641271,
+          25.2219132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1939,
+        "valid_from": "1939-01-01",
+        "valid_to": "1939-12-31",
+        "place_name": "北投庄營浴場",
+        "place_id": "hokutō002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1941,
+        "category": "公共浴場",
+        "visitor_num": 109301
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.50094,
+          25.134022
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1939,
+        "valid_from": "1939-01-01",
+        "valid_to": "1939-12-31",
+        "place_name": "礁溪公衆浴場",
+        "place_id": "shōkei002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1941,
+        "category": "公共浴場",
+        "visitor_num": 30000
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.776735,
+          24.830623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1939,
+        "valid_from": "1939-01-01",
+        "valid_to": "1939-12-31",
+        "place_name": "蘇澳公共浴場",
+        "place_id": "suō001",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1941,
+        "category": "公共浴場",
+        "visitor_num": 4000
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.850654,
+          24.597479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1939,
+        "valid_from": "1939-01-01",
+        "valid_to": "1939-12-31",
+        "place_name": "磺港砂溫泉場",
+        "place_id": "kanayama004",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1941,
+        "category": "公共浴場",
+        "visitor_num": 82000
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.64399,
+          25.228124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1940,
+        "valid_from": "1940-01-01",
+        "valid_to": "1940-12-31",
+        "place_name": "草山衆樂園",
+        "place_id": "sōzan002",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1942,
+        "category": "公共浴場",
+        "visitor_num": 83146
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.549783,
+          25.150813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1940,
+        "valid_from": "1940-01-01",
+        "valid_to": "1940-12-31",
+        "place_name": "北投公共浴場",
+        "place_id": "hokutō001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1942,
+        "category": "公共浴場",
+        "visitor_num": 68336
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.506944,
+          25.136389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1940,
+        "valid_from": "1940-01-01",
+        "valid_to": "1940-12-31",
+        "place_name": "礁溪公共浴場",
+        "place_id": "shōkei001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1942,
+        "category": "公共浴場",
+        "visitor_num": 26664
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.7764314,
+          24.830693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1940,
+        "valid_from": "1940-01-01",
+        "valid_to": "1940-12-31",
+        "place_name": "ウライ公共浴場",
+        "place_id": "urai001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1942,
+        "category": "公共浴場",
+        "visitor_num": 2642
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.551193,
+          24.863989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1940,
+        "valid_from": "1940-01-01",
+        "valid_to": "1940-12-31",
+        "place_name": "金山公共浴場",
+        "place_id": "kanayama001",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1942,
+        "category": "公共浴場",
+        "visitor_num": 10745
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.646361,
+          25.222147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1940,
+        "valid_from": "1940-01-01",
+        "valid_to": "1940-12-31",
+        "place_name": "金山同志公共浴場",
+        "place_id": "kanayama003",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1942,
+        "category": "公共浴場",
+        "visitor_num": 141678
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.640446,
+          25.221812
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1940,
+        "valid_from": "1940-01-01",
+        "valid_to": "1940-12-31",
+        "place_name": "金山婦人浴場",
+        "place_id": "kanayama002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1942,
+        "category": "公共浴場",
+        "visitor_num": 93794
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.641271,
+          25.2219132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1940,
+        "valid_from": "1940-01-01",
+        "valid_to": "1940-12-31",
+        "place_name": "北投街營浴場",
+        "place_id": "hokutō002",
+        "region": "臺北州",
+        "owner": "街營",
+        "source_title": "臺北州統計書",
+        "published_year": 1942,
+        "category": "公共浴場",
+        "visitor_num": 103391
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.50094,
+          25.134022
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1940,
+        "valid_from": "1940-01-01",
+        "valid_to": "1940-12-31",
+        "place_name": "礁溪庄公衆浴場",
+        "place_id": "shōkei002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1942,
+        "category": "公共浴場",
+        "visitor_num": 36000
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.776735,
+          24.830623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1940,
+        "valid_from": "1940-01-01",
+        "valid_to": "1940-12-31",
+        "place_name": "蘇澳庄碳酸泉浴場",
+        "place_id": "suō001",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1942,
+        "category": "公共浴場",
+        "visitor_num": 4200
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.850654,
+          24.597479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1940,
+        "valid_from": "1940-01-01",
+        "valid_to": "1940-12-31",
+        "place_name": "磺港砂溫泉場",
+        "place_id": "kanayama004",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1942,
+        "category": "公共浴場",
+        "visitor_num": 35000
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.64399,
+          25.228124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1941,
+        "valid_from": "1941-01-01",
+        "valid_to": "1941-12-31",
+        "place_name": "草山衆樂園",
+        "place_id": "sōzan002",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1943,
+        "category": "公共浴場",
+        "visitor_num": 80993
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.549783,
+          25.150813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1941,
+        "valid_from": "1941-01-01",
+        "valid_to": "1941-12-31",
+        "place_name": "北投公共浴場",
+        "place_id": "hokutō001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1943,
+        "category": "公共浴場",
+        "visitor_num": 64414
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.506944,
+          25.136389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1941,
+        "valid_from": "1941-01-01",
+        "valid_to": "1941-12-31",
+        "place_name": "ウライ公共浴場",
+        "place_id": "urai001",
+        "region": "臺北州",
+        "owner": "州營",
+        "source_title": "臺北州統計書",
+        "published_year": 1943,
+        "category": "公共浴場",
+        "visitor_num": 2190
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.551193,
+          24.863989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1941,
+        "valid_from": "1941-01-01",
+        "valid_to": "1941-12-31",
+        "place_name": "金山公共浴場",
+        "place_id": "kanayama001",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1943,
+        "category": "公共浴場",
+        "visitor_num": 6932
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.646361,
+          25.222147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1941,
+        "valid_from": "1941-01-01",
+        "valid_to": "1941-12-31",
+        "place_name": "北投街營浴場",
+        "place_id": "hokutō002",
+        "region": "臺北州",
+        "owner": "街營",
+        "source_title": "臺北州統計書",
+        "published_year": 1943,
+        "category": "公共浴場",
+        "visitor_num": 124363
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.50094,
+          25.134022
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1941,
+        "valid_from": "1941-01-01",
+        "valid_to": "1941-12-31",
+        "place_name": "金山婦人浴場",
+        "place_id": "kanayama002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1943,
+        "category": "公共浴場",
+        "visitor_num": 48035
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.641271,
+          25.2219132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1941,
+        "valid_from": "1941-01-01",
+        "valid_to": "1941-12-31",
+        "place_name": "礁溪庄公共浴場",
+        "place_id": "shōkei001",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1943,
+        "category": "公共浴場",
+        "visitor_num": 29377
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.7764314,
+          24.830693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1941,
+        "valid_from": "1941-01-01",
+        "valid_to": "1941-12-31",
+        "place_name": "礁溪庄公衆浴場",
+        "place_id": "shōkei002",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1943,
+        "category": "公共浴場",
+        "visitor_num": 70000
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.776735,
+          24.830623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1941,
+        "valid_from": "1941-01-01",
+        "valid_to": "1941-12-31",
+        "place_name": "蘇澳庄公共浴場",
+        "place_id": "suō001",
+        "region": "臺北州",
+        "owner": "庄營",
+        "source_title": "臺北州統計書",
+        "published_year": 1943,
+        "category": "公共浴場",
+        "visitor_num": 4200
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.850654,
+          24.597479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "year": 1941,
+        "valid_from": "1941-01-01",
+        "valid_to": "1941-12-31",
+        "place_name": "金山同志公共浴場",
+        "place_id": "kanayama003",
+        "region": "臺北州",
+        "owner": "會員組織",
+        "source_title": "臺北州統計書",
+        "published_year": 1943,
+        "category": "公共浴場",
+        "visitor_num": 76580
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.640446,
+          25.221812
+        ]
+      }
+    }
+  ]
+}
