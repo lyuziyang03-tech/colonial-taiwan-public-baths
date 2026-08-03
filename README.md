@@ -309,15 +309,3 @@ This project is intended for historical research and educational visualization.
 
 Please cite original archival sources when using the dataset.
 
----
-
-# Project Status
-
-**Current Version:** Prototype
-
-**Research Area:** Taihoku Prefecture, Colonial Taiwan
-
-**Period:** 1924–1941
-
-**Future Goal:**
-A comprehensive historical GIS database of public baths in Japanese colonial Taiwan.
